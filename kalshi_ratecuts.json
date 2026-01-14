@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {"title": "0 cuts", "yes_price": 1.00},
+    {"title": "1 cuts", "yes_price": 0.90},
+    {"title": "2 cuts", "yes_price": 0.75},
+    {"title": "3 cuts", "yes_price": 0.55},
+    {"title": "4 cuts", "yes_price": 0.30},
+    {"title": "5 cuts", "yes_price": 0.15},
+    {"title": "6 cuts", "yes_price": 0.05}
+  ]
+}
